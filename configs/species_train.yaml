@@ -1,0 +1,38 @@
+experiment_name: species_classifier_baseline
+
+data:
+  format: csv  # imagefolder or csv
+  image_size: 224
+
+  # imagefolder mode
+  train_dir: data/processed/plantnet/train
+  val_dir: data/processed/plantnet/val
+
+  # csv mode for PlantVillage-based species training
+  csv_path: data/processed/plantvillage/species_split.csv
+  image_root: data/processed/plantvillage
+  path_col: image_path
+  label_col: species
+  split_col: split
+
+model:
+  backbone: efficientnet_b0
+  pretrained: false
+  dropout: 0.2
+  num_classes: 3
+
+train:
+  seed: 42
+  batch_size: 32
+  num_workers: 0
+  epochs: 2
+  lr: 0.0003
+  weight_decay: 0.0001
+
+  # long-tail handling options
+  weighted_sampler: true
+  weighted_loss: true
+  loss_type: focal   # cross_entropy or focal
+  focal_gamma: 2.0
+
+  save_dir: models/species

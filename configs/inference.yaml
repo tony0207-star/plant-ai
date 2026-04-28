@@ -1,0 +1,13 @@
+device: auto  # auto, cpu, cuda
+
+species:
+  checkpoint_path: models/species/best.pt
+  class_map_path: models/species/class_to_idx.json
+  backbone: efficientnet_b0
+  image_size: 224
+
+disease:
+  checkpoint_path: models/disease/best.pt
+  class_map_path: models/disease/class_to_idx.json
+  backbone: efficientnet_b0
+  image_size: 224

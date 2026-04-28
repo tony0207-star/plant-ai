@@ -1,0 +1,37 @@
+experiment_name: disease_classifier_baseline
+
+data:
+  format: imagefolder  # imagefolder or csv
+  image_size: 224
+
+  # imagefolder mode
+  train_dir: data/processed/plantvillage/train
+  val_dir: data/processed/plantvillage/val
+
+  # csv mode
+  csv_path: data/raw/plantvillage/labels.csv
+  image_root: data/raw/plantvillage/images
+  path_col: image_path
+  label_col: label
+  split_col: split
+
+model:
+  backbone: efficientnet_b0
+  pretrained: false
+  dropout: 0.2
+  num_classes: 15
+
+train:
+  seed: 42
+  batch_size: 32
+  num_workers: 0
+  epochs: 2
+  lr: 0.0003
+  weight_decay: 0.0001
+
+  weighted_sampler: true
+  weighted_loss: true
+  loss_type: cross_entropy
+  focal_gamma: 2.0
+
+  save_dir: models/disease
