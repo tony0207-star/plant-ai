@@ -1,0 +1,22 @@
+﻿crop,disease,count,group
+All,Healthy,204909,healthy
+Eggplant,Eggplant Gray Mold,7271,disease
+Eggplant,Eggplant Powdery Mildew,4057,disease
+Pepper,Pepper Mild Mottle Virus,54429,disease
+Pepper,Pepper Leaf Spot,9053,disease
+Kabocha,Kabocha Leaf Spot,10549,disease
+Kabocha,Kabocha Powdery Mildew,8537,disease
+Strawberry,Strawberry Gray Mold,12981,disease
+Strawberry,Strawberry Powdery Mildew,11950,disease
+Lettuce,Lettuce Sclerotinia,22234,disease
+Lettuce,Lettuce Downy Mildew,22793,disease
+Watermelon,Watermelon Anthracnose,10286,disease
+Watermelon,Watermelon Powdery Mildew,7518,disease
+Zucchini,Zucchini Leaf Spot,3278,disease
+Green Pumpkin,CGMMV,22935,disease
+Cucumber,Cucumber Mosaic Virus,4411,disease
+Oriental Melon,Oriental Melon Downy Mildew,5677,disease
+Oriental Melon,Oriental Melon Powdery Mildew,6017,disease
+Tomato,Tomato Leaf Mold,11792,disease
+Tomato,Tomato Yellow Leaf Curl Virus,15246,disease
+Grape,Grape Downy Mildew,2950,disease

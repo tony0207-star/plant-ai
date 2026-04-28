@@ -1,0 +1,7 @@
+﻿metric,value
+total_samples,458873.0
+healthy_samples,204909.0
+disease_samples,253964.0
+max_disease_class,54429.0
+min_disease_class,2950.0
+max_min_ratio_disease_only,18.45
